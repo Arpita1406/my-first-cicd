@@ -15,6 +15,6 @@ test('Homepage should display welcome message', async () => {
 
   assert.strictEqual(
     response.text,
-    'Hello! My first CI/CD application is running!'
+    'Hello! My CI/CD pipeline is working automatically!'
   );
 });

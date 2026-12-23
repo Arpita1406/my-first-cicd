@@ -1,14 +1,10 @@
 
-const http = require("http");
+const express = require('express');
 
-const server = http.createServer((req, res) => {
-    res.writeHead(200, {
-        "Content-Type": "text/plain"
-    });
+const app = express();
 
-    res.end("Hello! My first CI/CD application is running.");
+app.get('/', (req, res) => {
+    res.send('Hello! My first CI/CD application is running!');
 });
 
-server.listen(3000, () => {
-    console.log("Server running on port 3000");
-});
+module.exports = app;
